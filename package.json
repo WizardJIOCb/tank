@@ -15,7 +15,7 @@
     "socket.io": "^4.7.5",
     "socket.io-client": "^4.7.5",
     "three": "^0.164.1",
-    "vite": "^5.2.11"
+    "vite": "6.4.6"
   },
   "devDependencies": {
     "@playwright/test": "^1.60.0"
